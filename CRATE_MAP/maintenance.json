@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T04:26:35Z",
+  "updated_at": "2026-12-02T06:05:00Z",
   "canonical": {
     "repository": "jujubeans85/JUICE",
     "branch": "main",
     "path": "CRATE_MAP/catalogue.json",
-    "source_commit": "5edac3b5a3381443c00d06557125b00d886a6c70",
-    "catalogue_blob_sha": "632ef87e97d95189828c5553e86d49f420aa141d"
+    "source_commit": "7c84f8c4047ed9c4d23e301b3e09f892931367f4",
+    "catalogue_blob_sha": "5db9476062846983ad2619f9d3e148b4c0430e48"
   },
   "coverage": {
-    "indexed_lists": 281,
+    "indexed_lists": 282,
     "public_complete_tracklists": 199,
-    "public_index_only_privacy_placeholders": 82,
-    "owner_private_complete_tracklists": 81,
-    "owner_complete_tracklists": 280,
+    "public_index_only_privacy_placeholders": 83,
+    "owner_private_complete_tracklists": 82,
+    "owner_complete_tracklists": 281,
     "owner_partial_tracklists": 1,
     "owner_index_only_tracklists": 0,
     "public_ordered_track_slots": 10037,
-    "owner_private_ordered_track_slots": 4811,
-    "total_owner_ordered_track_slots": 14848,
+    "owner_private_ordered_track_slots": 4816,
+    "total_owner_ordered_track_slots": 14853,
     "supplied_seeds_preserved": 79,
-    "curated_list_archives": 277,
+    "curated_list_archives": 278,
     "play_history_export_archives": 3,
     "play_history_ordered_events": 181,
     "distinct_supplied_seed_recordings": 37,
@@ -29,8 +29,8 @@
     "incomplete_reference_archives": 1
   },
   "verification": {
-    "maintenance_checked_at": "2026-11-28T04:26:35Z",
-    "scope": "Read current canonical and maintenance state; restored the private Site source and checked prior source/support revisions. Recent saved media metadata identifies a single celebration source recording: exact artist/title/version label and YouTube ID in its saved source filename. Independent indexed exact-ID listings agree. Preserved that reference and related video export metadata as CJ-295, without claiming audio/video equivalence. Verified all prior embedded records and artwork unchanged, separate public/private derivatives, ten renewable exact-ID queues, persistent offline version 18 and unchanged Site audience. No streaming audio downloaded or played; no inaccessible device inspection.",
+    "maintenance_checked_at": "2026-12-02T06:05:00Z",
+    "scope": "Reconciled one identified private saved export with current source and owner Site; confirmed old public offline output reproduced byte-for-byte using public covers. Earlier source checks retain their recorded dates.",
     "retained_track_verification": "Mixed: source metadata verification retained per recording; user-export metadata remains unverified and two inaccessible local-file references are marked unavailable.",
     "retained_checked_at_counts": {
       "2026-11-06": 20,
@@ -48,19 +48,20 @@
       "2026-11-19": 29,
       "2026-11-22": 5,
       "2026-11-24": 1,
-      "2026-11-28": 1
+      "2026-11-28": 1,
+      "2026-11-29": 5
     },
     "missing_track_verification": 0,
     "missing_track_checked_at": 0,
     "track_verification_counts": {
-      "metadata-verified": 14667,
+      "metadata-verified": 14672,
       "unavailable": 2,
       "unverified": 179
     },
-    "saved_exports_reviewed": 28,
+    "saved_exports_reviewed": 1,
     "saved_exports_match_archived_source": true,
     "new_or_changed_archives": 1,
-    "reviewed_file_count_basis": "25 prior source-export revision reads, one support-package revision read, and metadata for two new related media exports. Audio/video bytes were not accessed."
+    "reviewed_file_count_basis": "One newly identified private source export."
   },
   "unresolved": [
     {
@@ -71,7 +72,7 @@
     },
     {
       "code": "soundcloud_numeric_recording_id",
-      "track_slots": 2175,
+      "track_slots": 2180,
       "status": "retained-explicit-unknown",
       "note": "Native track permalinks and saved recording versions are retained; a numeric ID was not present in these captured rows. Do not invent IDs or YouTube equivalents."
     },
@@ -234,7 +235,7 @@
     "per_run_limit": 3,
     "completed_this_run": 0,
     "eligible_owner_index_only_lists": 0,
-    "note": "No eligible historical owner index-only lists remain. There are 82 public privacy placeholders and one partial harp reference with exact title/version unresolved."
+    "note": "No owner index-only historical entries; 83 public privacy placeholders and one partial owner reference."
   },
   "replay": {
     "exact_youtube_archives": 10,
@@ -245,31 +246,31 @@
   },
   "exports": {
     "public": {
-      "revision": "56ad5ad352f420e3",
+      "revision": "54550542f6c9c462",
       "derived_files_match_canonical": true
     },
     "owner": {
-      "revision": "59d47c6299a0dfe6",
-      "offline_sha256": "9dad723e17965cb7debe4f99a28980f351982f4d440881cc84818c0226f63c79",
-      "offline_bytes": 14978126,
+      "revision": "0c3a53b4e1401705",
+      "offline_sha256": "ff618da7e1306f317c9599e571d8bef83d96580292b67601a6ee3a49d080c1c4",
+      "offline_bytes": 14982406,
       "text_index_matches_merged_source": true,
       "offline_file_name": "CRATE_JUICE_Offline.html",
       "library_file_id": "libfile_58929fd121f881919694f3e92253054a",
-      "library_version": 18,
+      "library_version": 19,
       "existing_library_bytes_match": true,
-      "last_comparison_at": "2026-11-28T04:26:35Z",
-      "export_comparison_basis": "Replaced the same persistent identity with the validated owner export; verified returned version 18 and byte count. Every prior embedded record and cover byte remains unchanged.",
-      "last_metadata_check_at": "2026-11-28T04:26:35Z"
+      "last_comparison_at": "2026-12-02T06:05:00Z",
+      "export_comparison_basis": "Verified previous owner records and artwork, then replaced the same private export identity using version guard 18.",
+      "last_metadata_check_at": "2026-12-02T06:05:00Z"
     },
     "site": {
       "project_id": "appgprj_6ae092c4a3748191a1d56b61841da627",
       "url": "https://crate-juice-map.xntfsstt5z.chatgpt.site",
-      "source_commit": "f2e9c45bbf73cbfa6f7e6c3677559fd0ca6bdda3",
-      "version_id": "appgprj_6ae092c4a3748191a1d56b61841da627~appgver_4950b991bb6081919486859862e9aadf",
+      "source_commit": "da7cd71505688776c9255b535873f287e93bc6ba",
+      "version_id": "appgprj_6ae092c4a3748191a1d56b61841da627~appgver_98f335bfae588191a4bb69d2c1487502",
       "deployment_status": "succeeded",
       "audience": "existing-owner-private-unchanged",
-      "last_access_check_at": "2026-11-28T04:26:35Z",
-      "last_checked_version": 28
+      "last_access_check_at": "2026-12-02T06:05:00Z",
+      "last_checked_version": 29
     }
   },
   "device_scope": {
@@ -285,27 +286,6 @@
   },
   "history_limit": 12,
   "history": [
-    {
-      "checked_at": "2026-11-17T04:59:27Z",
-      "outcome": "preserved-new-exports",
-      "new_or_changed_lists": 4,
-      "new_complete_lists": 3,
-      "new_partial_references": 1,
-      "backfilled_lists": 0,
-      "coverage": {
-        "indexed": 276,
-        "owner_complete": 275,
-        "owner_partial": 1,
-        "ordered_track_slots": 14811
-      },
-      "actions": [
-        "Read current canonical source and private Site before changes. Checked seventeen prior saved export revisions and found four new source documents.",
-        "Preserved two distinct 72-hour Spotify lists with 1,040 and 1,042 exact ordered recordings, matching embedded CSV IDs against rendered rows. Independently preserved their original 26-item source order, including reference-only exclusions.",
-        "Extracted one shared YouTube link from two music gift PDFs; retained it as partial with unknown performer, title and version after metadata fetch failed.",
-        "Validated prior embedded records and artwork unchanged. Regenerated public and owner derivatives separately, retaining all private memberships in the owner overlay.",
-        "Replaced persistent offline version 12 with version 13 and published the same Site as version 23. Verified unchanged access policy and retained six existing exact-ID YouTube queues."
-      ]
-    },
     {
       "checked_at": "2026-11-18T04:31:30Z",
       "outcome": "reconciled",
@@ -503,6 +483,21 @@
         "Validated all prior embedded records and artwork unchanged. Rebuilt public and owner derivatives separately, retaining only generic private placeholders in public Git.",
         "Published the same private Site as version 28 and verified unchanged audience. Replaced the same persistent offline identity from version 17 to 18.",
         "Retained ten renewable queues with 125 exact ordered YouTube IDs and all unresolved metadata. No eligible historical owner index-only list remains."
+      ]
+    },
+    {
+      "checked_at": "2026-12-02T06:05:00Z",
+      "outcome": "reconciled",
+      "new_or_changed_lists": 1,
+      "backfilled_lists": 0,
+      "coverage": {
+        "indexed": 282,
+        "owner_complete": 281,
+        "owner_partial": 1,
+        "ordered_track_slots": 14853
+      },
+      "actions": [
+        "Owner-only CJ-296 reconciled to one saved export, with private membership retained. Existing Site republished; version 19 replaced the same offline identity."
       ]
     }
   ],
@@ -732,6 +727,13 @@
       "source_reference": "Resolve source_exports from this crate in the owner Site's dist/private-library.json. Saved media identities and exact recording membership remain owner-only.",
       "reviewed_at": "2026-11-28T04:26:35Z",
       "result": "Preserved a single recording selection established by saved source filename metadata and independent exact-ID listing evidence. Related rendered export metadata retained with unaudited audio/video pairing."
+    },
+    {
+      "crate_id": "CJ-296",
+      "track_count": 5,
+      "source_reference": "Owner Site dist/private-library.json; exact source and recordings remain in the owner overlay.",
+      "reviewed_at": "2026-12-02T06:05:00Z",
+      "result": "Five ordered native recording permalinks. Saved metadata verified; playback untested."
     }
   ],
   "identified_support_exports": [

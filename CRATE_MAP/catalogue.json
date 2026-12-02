@@ -1,5 +1,31 @@
 [
   {
+    "id": "CJ-296",
+    "position": "C10",
+    "symbol": "N5",
+    "edition": "2026-11-29",
+    "family": "PRIVATE",
+    "color": "#DCA9DC",
+    "owned": true,
+    "status": "EXISTING",
+    "artwork_status": "map only",
+    "image": "covers/CJ-296.svg",
+    "tracks_snapshot": 5,
+    "created_at": "2026-11-29",
+    "updated_at": "2026-12-02",
+    "title": "Owner-private crate CJ-296",
+    "lines": [
+      "Owner-private",
+      "CJ-296"
+    ],
+    "url": "https://crate-juice-map.xntfsstt5z.chatgpt.site/?q=CJ-296",
+    "source_platform": "private",
+    "source_visibility": "owner-only",
+    "tracklist_status": "index-only",
+    "tracks": [],
+    "note": "Source evidence retained only in the owner-private overlay."
+  },
+  {
     "symbol": "CB",
     "edition": "001",
     "family": "PRIVATE",
